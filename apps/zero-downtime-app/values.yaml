@@ -2,7 +2,7 @@ replicaCount: 4
 
 image:
   repository: 834922934299.dkr.ecr.us-east-1.amazonaws.com/zero-downtime-app
-  tag: v1
+  tag: v2
 
 service:
   port: 80
